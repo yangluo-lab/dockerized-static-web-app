@@ -33,3 +33,11 @@ cloud-devops-learning-project/
 ## My Understanding
 
 This project is not about building a complex website. It is about understanding how a simple app can be packaged, run, and later deployed.
+
+## Dockerfile Notes
+
+This Dockerfile uses nginx to serve the simple HTML page.
+
+- FROM nginx:alpine means the project uses a lightweight nginx web server image.
+- COPY index.html /usr/share/nginx/html/index.html means the HTML file is copied into nginx's default web page folder.
+- EXPOSE 80 means the container is expected to serve web traffic on port 80.
