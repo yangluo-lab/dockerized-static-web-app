@@ -8,31 +8,240 @@
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Cloud DevOps Learning Project</title>
+    <title>Dockerized Static Web App</title>
+
+    <style>
+
+        body {
+
+            font-family: Arial, sans-serif;
+
+            background-color: #f4f6f8;
+
+            color: #222;
+
+            margin: 0;
+
+            padding: 0;
+
+            line-height: 1.6;
+
+        }
+
+        .container {
+
+            max-width: 850px;
+
+            margin: 50px auto;
+
+            padding: 40px;
+
+            background-color: #ffffff;
+
+            border-radius: 12px;
+
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+
+        }
+
+        h1 {
+
+            color: #1f2937;
+
+            margin-bottom: 10px;
+
+        }
+
+        h2 {
+
+            color: #374151;
+
+            margin-top: 30px;
+
+            border-bottom: 2px solid #e5e7eb;
+
+            padding-bottom: 6px;
+
+        }
+
+        p {
+
+            font-size: 16px;
+
+        }
+
+        ul {
+
+            padding-left: 22px;
+        }
+
+        li {
+
+            margin-bottom: 8px;
+
+        }
+
+        .tagline {
+
+            color: #4b5563;
+
+            font-size: 18px;
+
+            margin-bottom: 30px;
+
+        }
+
+        .highlight {
+
+            background-color: #eef2ff;
+
+            border-left: 4px solid #4f46e5;
+
+            padding: 16px;
+
+            border-radius: 8px;
+
+            margin-top: 20px;
+
+        }
+
+        .tech-list {
+
+            display: flex;
+
+            flex-wrap: wrap;
+
+            gap: 10px;
+
+            padding-left: 0;
+
+            list-style: none;
+
+        }
+
+        .tech-list li {
+
+            background-color: #e5e7eb;
+
+            padding: 8px 12px;
+
+            border-radius: 20px;
+
+            font-size: 14px;
+
+        }
+
+        footer {
+
+            margin-top: 40px;
+
+            font-size: 14px;
+
+            color: #6b7280;
+
+            text-align: center;
+
+        }
+
+    </style>
 
 </head>
 
 <body>
 
-<h1>Cloud DevOps Learning Project</h1>
+<main class="container">
 
-<p>
+    <h1>Dockerized Static Web App</h1>
 
-    This is a simple web app created as part of my cloud and DevOps learning journey.
+    <p class="tagline">
 
-</p>
+        A simple static web application served with Nginx and packaged using Docker.
 
-<p>
+    </p>
 
-    The purpose of this project is to practise basic web structure, Docker, Linux, AWS, and deployment concepts.
+    <section>
 
-</p>
+        <h2>Project Goal</h2>
 
-<p>
+        <p>
 
-    This project will be used to explain how a simple application can be packaged with Docker and potentially deployed to AWS EC2 in the future.
+            The goal of this project is to understand how a basic web application can be
 
-</p>
+            packaged into a Docker image, run as a container, and later deployed to a cloud
+
+            server such as AWS EC2.
+
+        </p>
+
+    </section>
+
+    <section>
+
+        <h2>What I Practised</h2>
+
+        <ul>
+
+            <li>Writing a basic Dockerfile</li>
+
+            <li>Using Nginx to serve a static HTML page</li>
+
+            <li>Building a Docker image</li>
+
+            <li>Running a Docker container</li>
+
+            <li>Using port mapping to access the app in a browser</li>
+
+            <li>Checking container status and logs with Docker CLI</li>
+
+        </ul>
+
+    </section>
+
+    <section>
+
+        <h2>Technologies Used</h2>
+
+        <ul class="tech-list">
+
+            <li>HTML</li>
+
+            <li>CSS</li>
+
+            <li>Docker</li>
+
+            <li>Nginx</li>
+
+            <li>Linux concepts</li>
+
+            <li>AWS EC2 concept</li>
+
+        </ul>
+
+    </section>
+
+    <section class="highlight">
+
+        <h2>Future Deployment Idea</h2>
+
+        <p>
+
+            In the future, this project could be deployed to an AWS EC2 Linux server.
+
+            The application code could be stored on GitHub, pulled onto the server using SSH,
+
+            built into a Docker image, and run as a container in the cloud.
+
+        </p>
+
+    </section>
+
+    <footer>
+
+        Project 1: Cloud and DevOps Learning Portfolio
+
+    </footer>
+
+</main>
 
 </body>
 
