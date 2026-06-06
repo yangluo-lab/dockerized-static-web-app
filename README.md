@@ -4,6 +4,10 @@
 
 This is a simple static web application containerised with Docker and served using Nginx. The project demonstrates how a basic web app can be packaged into a Docker image, run as a container, accessed through port mapping, and prepared for future deployment to AWS EC2.
 
+## Project Status
+
+This project currently runs locally using Docker and Nginx. It includes a Dockerfile, local build/run instructions, basic container log inspection, and troubleshooting notes. Future improvements may include deployment to AWS EC2 and a simple GitHub Actions CI/CD workflow.
+
 ## Why I built this
 
 I built this project because I wanted to turn abstract cloud and DevOps concepts into something practical. Instead of only learning separate terms, I want to understand how a simple application can be packaged, run, and potentially deployed to the cloud.
@@ -31,6 +35,19 @@ Through this project, I practised:
 - AWS EC2 concept
 - SSH concept
 - Basic logs and troubleshooting concept
+
+## Project Structure
+
+```text
+
+dockerized-static-web-app/
+
+├── Dockerfile
+├── README.md
+├── index.html
+├── notes.md
+└── .gitignore
+```
 
 ## What Docker Does in This Project
 
